@@ -1,0 +1,3206 @@
+{
+  "vitamins": [
+    {
+      "name": "Vitamin A",
+      "rda": "700 mcg RAE",
+      "category": "Fat-Soluble Vitamin",
+      "benefits": "Vision, immune function, skin health",
+      "top_foods": [
+        {
+          "food": "Sweet potato (baked)",
+          "amount": "1438 mcg per cup"
+        },
+        {
+          "food": "Beef liver",
+          "amount": "6582 mcg per 3 oz"
+        },
+        {
+          "food": "Spinach (cooked)",
+          "amount": "943 mcg per cup"
+        },
+        {
+          "food": "Carrots (raw)",
+          "amount": "1019 mcg per cup"
+        },
+        {
+          "food": "Cantaloupe",
+          "amount": "270 mcg per cup"
+        },
+        {
+          "food": "Red bell pepper",
+          "amount": "257 mcg per cup"
+        },
+        {
+          "food": "Mango",
+          "amount": "181 mcg per cup"
+        },
+        {
+          "food": "Black-eyed peas",
+          "amount": "66 mcg per cup"
+        },
+        {
+          "food": "Apricots (dried)",
+          "amount": "237 mcg per cup"
+        },
+        {
+          "food": "Broccoli (cooked)",
+          "amount": "120 mcg per cup"
+        },
+        {
+          "food": "Winter squash",
+          "amount": "1144 mcg per cup"
+        },
+        {
+          "food": "Kale (cooked)",
+          "amount": "885 mcg per cup"
+        },
+        {
+          "food": "Collard greens",
+          "amount": "722 mcg per cup"
+        },
+        {
+          "food": "Turnip greens",
+          "amount": "549 mcg per cup"
+        },
+        {
+          "food": "Swiss chard",
+          "amount": "536 mcg per cup"
+        },
+        {
+          "food": "Pumpkin",
+          "amount": "953 mcg per cup"
+        },
+        {
+          "food": "Romaine lettuce",
+          "amount": "205 mcg per 2 cups"
+        },
+        {
+          "food": "Papaya",
+          "amount": "74 mcg per cup"
+        },
+        {
+          "food": "Red tomatoes",
+          "amount": "76 mcg per cup"
+        },
+        {
+          "food": "Butternut squash",
+          "amount": "1144 mcg per cup"
+        },
+        {
+          "food": "Hubbard squash",
+          "amount": "1150 mcg per cup"
+        },
+        {
+          "food": "Mustard greens",
+          "amount": "524 mcg per cup"
+        },
+        {
+          "food": "Dandelion greens",
+          "amount": "279 mcg per cup"
+        },
+        {
+          "food": "Beet greens",
+          "amount": "276 mcg per cup"
+        },
+        {
+          "food": "Grapefruit (pink/red)",
+          "amount": "143 mcg per cup"
+        },
+        {
+          "food": "Watermelon",
+          "amount": "80 mcg per cup"
+        },
+        {
+          "food": "Tangerine",
+          "amount": "60 mcg per fruit"
+        },
+        {
+          "food": "Peach",
+          "amount": "49 mcg per peach"
+        },
+        {
+          "food": "Nectarine",
+          "amount": "47 mcg per fruit"
+        },
+        {
+          "food": "Arugula",
+          "amount": "48 mcg per cup"
+        }
+      ]
+    },
+    {
+      "name": "Vitamin B1 (Thiamine)",
+      "rda": "1.1 mg",
+      "category": "Water-Soluble Vitamin",
+      "benefits": "Energy metabolism, nerve function",
+      "top_foods": [
+        {
+          "food": "Fortified breakfast cereal",
+          "amount": "1.5 mg per serving"
+        },
+        {
+          "food": "Pork chop",
+          "amount": "0.96 mg per 3 oz"
+        },
+        {
+          "food": "Trout",
+          "amount": "0.48 mg per 3 oz"
+        },
+        {
+          "food": "Black beans",
+          "amount": "0.42 mg per cup"
+        },
+        {
+          "food": "Mussels",
+          "amount": "0.32 mg per 3 oz"
+        },
+        {
+          "food": "Tuna",
+          "amount": "0.43 mg per 3 oz"
+        },
+        {
+          "food": "Sunflower seeds",
+          "amount": "0.41 mg per 1/4 cup"
+        },
+        {
+          "food": "Acorn squash",
+          "amount": "0.34 mg per cup"
+        },
+        {
+          "food": "Whole grain bread",
+          "amount": "0.17 mg per slice"
+        },
+        {
+          "food": "Navy beans",
+          "amount": "0.37 mg per cup"
+        },
+        {
+          "food": "Lentils",
+          "amount": "0.33 mg per cup"
+        },
+        {
+          "food": "Peas (green)",
+          "amount": "0.41 mg per cup"
+        },
+        {
+          "food": "Macadamia nuts",
+          "amount": "0.36 mg per oz"
+        },
+        {
+          "food": "Soybeans",
+          "amount": "0.47 mg per cup"
+        },
+        {
+          "food": "Rice (white, enriched)",
+          "amount": "0.26 mg per cup"
+        },
+        {
+          "food": "Oatmeal",
+          "amount": "0.19 mg per cup"
+        },
+        {
+          "food": "Asparagus",
+          "amount": "0.19 mg per cup"
+        },
+        {
+          "food": "Flaxseeds",
+          "amount": "0.31 mg per 2 tbsp"
+        },
+        {
+          "food": "Brussels sprouts",
+          "amount": "0.16 mg per cup"
+        },
+        {
+          "food": "Orange juice",
+          "amount": "0.22 mg per cup"
+        },
+        {
+          "food": "Pecans",
+          "amount": "0.19 mg per oz"
+        },
+        {
+          "food": "Spinach (cooked)",
+          "amount": "0.17 mg per cup"
+        },
+        {
+          "food": "Cantaloupe",
+          "amount": "0.11 mg per cup"
+        },
+        {
+          "food": "Pinto beans",
+          "amount": "0.33 mg per cup"
+        },
+        {
+          "food": "Wheat germ",
+          "amount": "0.54 mg per 1/4 cup"
+        },
+        {
+          "food": "Edamame",
+          "amount": "0.23 mg per cup"
+        },
+        {
+          "food": "Lima beans",
+          "amount": "0.30 mg per cup"
+        },
+        {
+          "food": "Brown rice",
+          "amount": "0.19 mg per cup"
+        },
+        {
+          "food": "Pistachios",
+          "amount": "0.24 mg per oz"
+        },
+        {
+          "food": "Beef (lean)",
+          "amount": "0.07 mg per 3 oz"
+        }
+      ]
+    },
+    {
+      "name": "Vitamin B2 (Riboflavin)",
+      "rda": "1.1 mg",
+      "category": "Water-Soluble Vitamin",
+      "benefits": "Energy production, cell function",
+      "top_foods": [
+        {
+          "food": "Beef liver",
+          "amount": "2.9 mg per 3 oz"
+        },
+        {
+          "food": "Fortified breakfast cereal",
+          "amount": "1.7 mg per serving"
+        },
+        {
+          "food": "Yogurt (plain)",
+          "amount": "0.6 mg per cup"
+        },
+        {
+          "food": "Milk",
+          "amount": "0.45 mg per cup"
+        },
+        {
+          "food": "Clams",
+          "amount": "0.43 mg per 3 oz"
+        },
+        {
+          "food": "Portobello mushrooms",
+          "amount": "0.49 mg per cup"
+        },
+        {
+          "food": "Almonds",
+          "amount": "0.29 mg per oz"
+        },
+        {
+          "food": "Cheese (cheddar)",
+          "amount": "0.42 mg per 1.5 oz"
+        },
+        {
+          "food": "Eggs",
+          "amount": "0.45 mg per 2 eggs"
+        },
+        {
+          "food": "Salmon",
+          "amount": "0.38 mg per 3 oz"
+        },
+        {
+          "food": "Spinach (cooked)",
+          "amount": "0.42 mg per cup"
+        },
+        {
+          "food": "Quinoa",
+          "amount": "0.39 mg per cup"
+        },
+        {
+          "food": "Chicken breast",
+          "amount": "0.31 mg per 3 oz"
+        },
+        {
+          "food": "Turkey",
+          "amount": "0.33 mg per 3 oz"
+        },
+        {
+          "food": "Cottage cheese",
+          "amount": "0.37 mg per cup"
+        },
+        {
+          "food": "Asparagus",
+          "amount": "0.23 mg per cup"
+        },
+        {
+          "food": "Beef (lean)",
+          "amount": "0.25 mg per 3 oz"
+        },
+        {
+          "food": "Broccoli",
+          "amount": "0.20 mg per cup"
+        },
+        {
+          "food": "Brussels sprouts",
+          "amount": "0.17 mg per cup"
+        },
+        {
+          "food": "Soybeans (edamame)",
+          "amount": "0.56 mg per cup"
+        },
+        {
+          "food": "Venison",
+          "amount": "0.58 mg per 3 oz"
+        },
+        {
+          "food": "Mozzarella cheese",
+          "amount": "0.28 mg per oz"
+        },
+        {
+          "food": "Feta cheese",
+          "amount": "0.24 mg per oz"
+        },
+        {
+          "food": "Oysters",
+          "amount": "0.24 mg per 3 oz"
+        },
+        {
+          "food": "Mackerel",
+          "amount": "0.36 mg per 3 oz"
+        },
+        {
+          "food": "Tempeh",
+          "amount": "0.36 mg per cup"
+        },
+        {
+          "food": "Trout",
+          "amount": "0.29 mg per 3 oz"
+        },
+        {
+          "food": "Kefir",
+          "amount": "0.34 mg per cup"
+        },
+        {
+          "food": "Ricotta cheese",
+          "amount": "0.48 mg per cup"
+        },
+        {
+          "food": "Sun-dried tomatoes",
+          "amount": "0.21 mg per cup"
+        }
+      ]
+    },
+    {
+      "name": "Vitamin B3 (Niacin)",
+      "rda": "14 mg NE",
+      "category": "Water-Soluble Vitamin",
+      "benefits": "Metabolism, DNA repair, hormone production",
+      "top_foods": [
+        {
+          "food": "Beef liver",
+          "amount": "14.9 mg per 3 oz"
+        },
+        {
+          "food": "Chicken breast",
+          "amount": "13.7 mg per 3 oz"
+        },
+        {
+          "food": "Turkey breast",
+          "amount": "13.1 mg per 3 oz"
+        },
+        {
+          "food": "Tuna (yellowfin)",
+          "amount": "21.9 mg per 3 oz"
+        },
+        {
+          "food": "Salmon",
+          "amount": "10.6 mg per 3 oz"
+        },
+        {
+          "food": "Pork chop",
+          "amount": "6.3 mg per 3 oz"
+        },
+        {
+          "food": "Fortified breakfast cereal",
+          "amount": "20 mg per serving"
+        },
+        {
+          "food": "Peanuts",
+          "amount": "4.6 mg per oz"
+        },
+        {
+          "food": "Brown rice",
+          "amount": "5.2 mg per cup"
+        },
+        {
+          "food": "Mushrooms",
+          "amount": "7.6 mg per cup"
+        },
+        {
+          "food": "Avocado",
+          "amount": "3.5 mg per avocado"
+        },
+        {
+          "food": "Green peas",
+          "amount": "3.2 mg per cup"
+        },
+        {
+          "food": "Sunflower seeds",
+          "amount": "2.8 mg per oz"
+        },
+        {
+          "food": "Beef (lean ground)",
+          "amount": "6.2 mg per 3 oz"
+        },
+        {
+          "food": "Lentils",
+          "amount": "2.1 mg per cup"
+        },
+        {
+          "food": "Sweet potato",
+          "amount": "1.7 mg per cup"
+        },
+        {
+          "food": "Whole wheat bread",
+          "amount": "1.4 mg per slice"
+        },
+        {
+          "food": "Sardines",
+          "amount": "5.2 mg per 3 oz"
+        },
+        {
+          "food": "Swordfish",
+          "amount": "10.0 mg per 3 oz"
+        },
+        {
+          "food": "Anchovies",
+          "amount": "6.8 mg per 3 oz"
+        },
+        {
+          "food": "Venison",
+          "amount": "7.1 mg per 3 oz"
+        },
+        {
+          "food": "Mahi-mahi",
+          "amount": "9.2 mg per 3 oz"
+        },
+        {
+          "food": "Halibut",
+          "amount": "8.1 mg per 3 oz"
+        },
+        {
+          "food": "Trout",
+          "amount": "7.2 mg per 3 oz"
+        },
+        {
+          "food": "Mackerel",
+          "amount": "8.4 mg per 3 oz"
+        },
+        {
+          "food": "Lamb",
+          "amount": "6.0 mg per 3 oz"
+        },
+        {
+          "food": "Wild rice",
+          "amount": "4.2 mg per cup"
+        },
+        {
+          "food": "Barley",
+          "amount": "3.6 mg per cup"
+        },
+        {
+          "food": "Rabbit",
+          "amount": "7.8 mg per 3 oz"
+        },
+        {
+          "food": "Spirulina",
+          "amount": "4.0 mg per oz"
+        }
+      ]
+    },
+    {
+      "name": "Vitamin B5 (Pantothenic Acid)",
+      "rda": "5 mg",
+      "category": "Water-Soluble Vitamin",
+      "benefits": "Energy metabolism, hormone synthesis",
+      "top_foods": [
+        {
+          "food": "Beef liver",
+          "amount": "8.3 mg per 3 oz"
+        },
+        {
+          "food": "Fortified breakfast cereal",
+          "amount": "5.0 mg per serving"
+        },
+        {
+          "food": "Shiitake mushrooms",
+          "amount": "5.2 mg per cup"
+        },
+        {
+          "food": "Sunflower seeds",
+          "amount": "2.4 mg per oz"
+        },
+        {
+          "food": "Chicken breast",
+          "amount": "1.5 mg per 3 oz"
+        },
+        {
+          "food": "Tuna",
+          "amount": "1.6 mg per 3 oz"
+        },
+        {
+          "food": "Avocado",
+          "amount": "2.0 mg per avocado"
+        },
+        {
+          "food": "Salmon",
+          "amount": "1.9 mg per 3 oz"
+        },
+        {
+          "food": "Sweet potato",
+          "amount": "1.8 mg per cup"
+        },
+        {
+          "food": "Lentils",
+          "amount": "1.3 mg per cup"
+        },
+        {
+          "food": "Eggs",
+          "amount": "1.4 mg per 2 eggs"
+        },
+        {
+          "food": "Milk",
+          "amount": "0.9 mg per cup"
+        },
+        {
+          "food": "Turkey",
+          "amount": "1.0 mg per 3 oz"
+        },
+        {
+          "food": "Yogurt",
+          "amount": "1.3 mg per cup"
+        },
+        {
+          "food": "Broccoli",
+          "amount": "1.2 mg per cup"
+        },
+        {
+          "food": "Pork",
+          "amount": "1.1 mg per 3 oz"
+        },
+        {
+          "food": "Whole wheat bread",
+          "amount": "0.4 mg per slice"
+        },
+        {
+          "food": "Crimini mushrooms",
+          "amount": "2.1 mg per cup"
+        },
+        {
+          "food": "Lobster",
+          "amount": "1.4 mg per 3 oz"
+        },
+        {
+          "food": "Trout",
+          "amount": "1.8 mg per 3 oz"
+        },
+        {
+          "food": "Duck",
+          "amount": "1.5 mg per 3 oz"
+        },
+        {
+          "food": "Chicken liver",
+          "amount": "6.2 mg per 3 oz"
+        },
+        {
+          "food": "Corn",
+          "amount": "0.7 mg per cup"
+        },
+        {
+          "food": "Cauliflower",
+          "amount": "1.0 mg per cup"
+        },
+        {
+          "food": "Portobello mushrooms",
+          "amount": "1.8 mg per cup"
+        },
+        {
+          "food": "Peanuts",
+          "amount": "1.0 mg per oz"
+        },
+        {
+          "food": "Split peas",
+          "amount": "1.2 mg per cup"
+        },
+        {
+          "food": "White mushrooms",
+          "amount": "1.7 mg per cup"
+        },
+        {
+          "food": "Beef kidney",
+          "amount": "3.8 mg per 3 oz"
+        },
+        {
+          "food": "Oyster mushrooms",
+          "amount": "1.3 mg per cup"
+        }
+      ]
+    },
+    {
+      "name": "Vitamin B6 (Pyridoxine)",
+      "rda": "1.3 mg",
+      "category": "Water-Soluble Vitamin",
+      "benefits": "Brain development, immune function",
+      "top_foods": [
+        {
+          "food": "Chickpeas",
+          "amount": "1.1 mg per cup"
+        },
+        {
+          "food": "Beef liver",
+          "amount": "0.9 mg per 3 oz"
+        },
+        {
+          "food": "Tuna (yellowfin)",
+          "amount": "1.2 mg per 3 oz"
+        },
+        {
+          "food": "Salmon",
+          "amount": "0.9 mg per 3 oz"
+        },
+        {
+          "food": "Chicken breast",
+          "amount": "0.9 mg per 3 oz"
+        },
+        {
+          "food": "Fortified breakfast cereal",
+          "amount": "2.0 mg per serving"
+        },
+        {
+          "food": "Potatoes (with skin)",
+          "amount": "0.7 mg per potato"
+        },
+        {
+          "food": "Turkey",
+          "amount": "0.8 mg per 3 oz"
+        },
+        {
+          "food": "Banana",
+          "amount": "0.4 mg per banana"
+        },
+        {
+          "food": "Marinara sauce",
+          "amount": "0.4 mg per cup"
+        },
+        {
+          "food": "Pork chop",
+          "amount": "0.6 mg per 3 oz"
+        },
+        {
+          "food": "Roast beef",
+          "amount": "0.5 mg per 3 oz"
+        },
+        {
+          "food": "Hazelnuts",
+          "amount": "0.2 mg per oz"
+        },
+        {
+          "food": "Avocado",
+          "amount": "0.4 mg per avocado"
+        },
+        {
+          "food": "Sunflower seeds",
+          "amount": "0.3 mg per oz"
+        },
+        {
+          "food": "Spinach (cooked)",
+          "amount": "0.4 mg per cup"
+        },
+        {
+          "food": "Prunes",
+          "amount": "0.5 mg per cup"
+        },
+        {
+          "food": "Pistachios",
+          "amount": "0.5 mg per oz"
+        },
+        {
+          "food": "Sweet red pepper",
+          "amount": "0.3 mg per cup"
+        },
+        {
+          "food": "Watermelon",
+          "amount": "0.3 mg per cup"
+        },
+        {
+          "food": "Acorn squash",
+          "amount": "0.4 mg per cup"
+        },
+        {
+          "food": "Bulgur",
+          "amount": "0.3 mg per cup"
+        },
+        {
+          "food": "Halibut",
+          "amount": "0.7 mg per 3 oz"
+        },
+        {
+          "food": "Swordfish",
+          "amount": "1.0 mg per 3 oz"
+        },
+        {
+          "food": "Winter squash",
+          "amount": "0.3 mg per cup"
+        },
+        {
+          "food": "Chestnuts",
+          "amount": "0.5 mg per oz"
+        },
+        {
+          "food": "Trout",
+          "amount": "0.6 mg per 3 oz"
+        },
+        {
+          "food": "Duck",
+          "amount": "0.5 mg per 3 oz"
+        },
+        {
+          "food": "Sesame seeds",
+          "amount": "0.2 mg per oz"
+        },
+        {
+          "food": "Beef (ground)",
+          "amount": "0.4 mg per 3 oz"
+        }
+      ]
+    },
+    {
+      "name": "Vitamin B7 (Biotin)",
+      "rda": "30 mcg",
+      "category": "Water-Soluble Vitamin",
+      "benefits": "Hair, skin, nail health, metabolism",
+      "top_foods": [
+        {
+          "food": "Beef liver",
+          "amount": "31 mcg per 3 oz"
+        },
+        {
+          "food": "Egg (whole)",
+          "amount": "10 mcg per egg"
+        },
+        {
+          "food": "Salmon",
+          "amount": "5 mcg per 3 oz"
+        },
+        {
+          "food": "Pork chop",
+          "amount": "4 mcg per 3 oz"
+        },
+        {
+          "food": "Sunflower seeds",
+          "amount": "9.6 mcg per 1/4 cup"
+        },
+        {
+          "food": "Sweet potato",
+          "amount": "4.8 mcg per cup"
+        },
+        {
+          "food": "Almonds",
+          "amount": "14 mcg per 1/4 cup"
+        },
+        {
+          "food": "Tuna",
+          "amount": "0.6 mcg per 3 oz"
+        },
+        {
+          "food": "Spinach (cooked)",
+          "amount": "0.7 mcg per cup"
+        },
+        {
+          "food": "Broccoli",
+          "amount": "0.4 mcg per cup"
+        },
+        {
+          "food": "Cheddar cheese",
+          "amount": "0.4 mcg per oz"
+        },
+        {
+          "food": "Avocado",
+          "amount": "2 mcg per avocado"
+        },
+        {
+          "food": "Cauliflower",
+          "amount": "4 mcg per cup"
+        },
+        {
+          "food": "Whole wheat bread",
+          "amount": "6 mcg per slice"
+        },
+        {
+          "food": "Peanuts",
+          "amount": "5 mcg per oz"
+        },
+        {
+          "food": "Walnuts",
+          "amount": "9.5 mcg per oz"
+        },
+        {
+          "food": "Soybeans",
+          "amount": "8.2 mcg per cup"
+        },
+        {
+          "food": "Oats",
+          "amount": "8 mcg per cup"
+        },
+        {
+          "food": "Mushrooms",
+          "amount": "5.6 mcg per cup"
+        },
+        {
+          "food": "Banana",
+          "amount": "0.2 mcg per banana"
+        },
+        {
+          "food": "Pecans",
+          "amount": "4.3 mcg per oz"
+        },
+        {
+          "food": "Tomatoes",
+          "amount": "1.2 mcg per cup"
+        },
+        {
+          "food": "Chicken liver",
+          "amount": "138 mcg per 3 oz"
+        },
+        {
+          "food": "Nutritional yeast",
+          "amount": "21 mcg per 2 tbsp"
+        },
+        {
+          "food": "Raspberries",
+          "amount": "0.2 mcg per cup"
+        },
+        {
+          "food": "Chard",
+          "amount": "1.0 mcg per cup"
+        },
+        {
+          "food": "Onions",
+          "amount": "1.0 mcg per cup"
+        },
+        {
+          "food": "Royal jelly",
+          "amount": "5.1 mcg per tbsp"
+        },
+        {
+          "food": "Hazelnuts",
+          "amount": "11 mcg per oz"
+        },
+        {
+          "food": "Peanut butter",
+          "amount": "14 mcg per 2 tbsp"
+        }
+      ]
+    },
+    {
+      "name": "Vitamin B9 (Folate)",
+      "rda": "400 mcg DFE",
+      "category": "Water-Soluble Vitamin",
+      "benefits": "DNA synthesis, cell division, pregnancy health",
+      "top_foods": [
+        {
+          "food": "Beef liver",
+          "amount": "215 mcg per 3 oz"
+        },
+        {
+          "food": "Spinach (cooked)",
+          "amount": "263 mcg per cup"
+        },
+        {
+          "food": "Black-eyed peas",
+          "amount": "358 mcg per cup"
+        },
+        {
+          "food": "Fortified breakfast cereal",
+          "amount": "400 mcg per serving"
+        },
+        {
+          "food": "Rice (white, enriched)",
+          "amount": "195 mcg per cup"
+        },
+        {
+          "food": "Asparagus",
+          "amount": "268 mcg per cup"
+        },
+        {
+          "food": "Brussels sprouts",
+          "amount": "157 mcg per cup"
+        },
+        {
+          "food": "Lettuce (romaine)",
+          "amount": "64 mcg per cup"
+        },
+        {
+          "food": "Avocado",
+          "amount": "90 mcg per avocado"
+        },
+        {
+          "food": "Broccoli",
+          "amount": "104 mcg per cup"
+        },
+        {
+          "food": "Mustard greens",
+          "amount": "103 mcg per cup"
+        },
+        {
+          "food": "Green peas",
+          "amount": "101 mcg per cup"
+        },
+        {
+          "food": "Kidney beans",
+          "amount": "230 mcg per cup"
+        },
+        {
+          "food": "Peanuts",
+          "amount": "88 mcg per oz"
+        },
+        {
+          "food": "Sunflower seeds",
+          "amount": "76 mcg per oz"
+        },
+        {
+          "food": "Orange juice",
+          "amount": "74 mcg per cup"
+        },
+        {
+          "food": "Lentils",
+          "amount": "358 mcg per cup"
+        },
+        {
+          "food": "Beets",
+          "amount": "148 mcg per cup"
+        },
+        {
+          "food": "Papaya",
+          "amount": "53 mcg per cup"
+        },
+        {
+          "food": "Eggs",
+          "amount": "44 mcg per 2 eggs"
+        },
+        {
+          "food": "Turnip greens",
+          "amount": "170 mcg per cup"
+        },
+        {
+          "food": "Collard greens",
+          "amount": "177 mcg per cup"
+        },
+        {
+          "food": "Lima beans",
+          "amount": "156 mcg per cup"
+        },
+        {
+          "food": "Chickpeas",
+          "amount": "282 mcg per cup"
+        },
+        {
+          "food": "Pinto beans",
+          "amount": "294 mcg per cup"
+        },
+        {
+          "food": "Okra",
+          "amount": "134 mcg per cup"
+        },
+        {
+          "food": "Artichoke",
+          "amount": "107 mcg per medium"
+        },
+        {
+          "food": "Wheat germ",
+          "amount": "100 mcg per 1/4 cup"
+        },
+        {
+          "food": "Cabbage",
+          "amount": "43 mcg per cup"
+        },
+        {
+          "food": "Cauliflower",
+          "amount": "54 mcg per cup"
+        }
+      ]
+    },
+    {
+      "name": "Vitamin B12 (Cobalamin)",
+      "rda": "2.4 mcg",
+      "category": "Water-Soluble Vitamin",
+      "benefits": "Nerve function, red blood cell formation",
+      "top_foods": [
+        {
+          "food": "Clams",
+          "amount": "84.1 mcg per 3 oz"
+        },
+        {
+          "food": "Beef liver",
+          "amount": "70.7 mcg per 3 oz"
+        },
+        {
+          "food": "Fortified breakfast cereal",
+          "amount": "6.0 mcg per serving"
+        },
+        {
+          "food": "Trout",
+          "amount": "5.4 mcg per 3 oz"
+        },
+        {
+          "food": "Salmon",
+          "amount": "4.9 mcg per 3 oz"
+        },
+        {
+          "food": "Tuna",
+          "amount": "2.5 mcg per 3 oz"
+        },
+        {
+          "food": "Beef (ground)",
+          "amount": "2.4 mcg per 3 oz"
+        },
+        {
+          "food": "Nutritional yeast",
+          "amount": "24 mcg per 2 tbsp"
+        },
+        {
+          "food": "Swiss cheese",
+          "amount": "1.7 mcg per 1.5 oz"
+        },
+        {
+          "food": "Milk",
+          "amount": "1.2 mcg per cup"
+        },
+        {
+          "food": "Chicken breast",
+          "amount": "0.3 mcg per 3 oz"
+        },
+        {
+          "food": "Eggs",
+          "amount": "1.2 mcg per 2 eggs"
+        },
+        {
+          "food": "Turkey",
+          "amount": "1.0 mcg per 3 oz"
+        },
+        {
+          "food": "Crab",
+          "amount": "9.8 mcg per 3 oz"
+        },
+        {
+          "food": "Lobster",
+          "amount": "2.8 mcg per 3 oz"
+        },
+        {
+          "food": "Sardines",
+          "amount": "8.2 mcg per 3 oz"
+        },
+        {
+          "food": "Yogurt (plain)",
+          "amount": "1.1 mcg per cup"
+        },
+        {
+          "food": "Fortified soy milk",
+          "amount": "3.0 mcg per cup"
+        },
+        {
+          "food": "Fortified almond milk",
+          "amount": "3.0 mcg per cup"
+        },
+        {
+          "food": "Mussels",
+          "amount": "20.4 mcg per 3 oz"
+        },
+        {
+          "food": "Octopus",
+          "amount": "36 mcg per 3 oz"
+        },
+        {
+          "food": "Mackerel",
+          "amount": "19 mcg per 3 oz"
+        },
+        {
+          "food": "Herring",
+          "amount": "18.7 mcg per 3 oz"
+        },
+        {
+          "food": "Caviar",
+          "amount": "20 mcg per tbsp"
+        },
+        {
+          "food": "Oysters",
+          "amount": "16.4 mcg per 3 oz"
+        },
+        {
+          "food": "Lamb",
+          "amount": "2.7 mcg per 3 oz"
+        },
+        {
+          "food": "Feta cheese",
+          "amount": "1.7 mcg per 1.5 oz"
+        },
+        {
+          "food": "Cottage cheese",
+          "amount": "1.3 mcg per cup"
+        },
+        {
+          "food": "Fortified tofu",
+          "amount": "2.4 mcg per serving"
+        },
+        {
+          "food": "Nori (seaweed)",
+          "amount": "2.4 mcg per sheet"
+        }
+      ]
+    },
+    {
+      "name": "Vitamin C (Ascorbic Acid)",
+      "rda": "75 mg",
+      "category": "Water-Soluble Vitamin",
+      "benefits": "Immune function, collagen synthesis, antioxidant",
+      "top_foods": [
+        {
+          "food": "Guava",
+          "amount": "377 mg per cup"
+        },
+        {
+          "food": "Red bell pepper",
+          "amount": "190 mg per cup"
+        },
+        {
+          "food": "Kiwi",
+          "amount": "167 mg per cup"
+        },
+        {
+          "food": "Orange juice",
+          "amount": "124 mg per cup"
+        },
+        {
+          "food": "Orange",
+          "amount": "70 mg per orange"
+        },
+        {
+          "food": "Strawberries",
+          "amount": "89 mg per cup"
+        },
+        {
+          "food": "Papaya",
+          "amount": "88 mg per cup"
+        },
+        {
+          "food": "Broccoli (cooked)",
+          "amount": "101 mg per cup"
+        },
+        {
+          "food": "Brussels sprouts",
+          "amount": "97 mg per cup"
+        },
+        {
+          "food": "Grapefruit",
+          "amount": "79 mg per cup"
+        },
+        {
+          "food": "Pineapple",
+          "amount": "79 mg per cup"
+        },
+        {
+          "food": "Mango",
+          "amount": "60 mg per cup"
+        },
+        {
+          "food": "Cauliflower",
+          "amount": "52 mg per cup"
+        },
+        {
+          "food": "Lemon",
+          "amount": "45 mg per lemon"
+        },
+        {
+          "food": "Kale",
+          "amount": "80 mg per cup"
+        },
+        {
+          "food": "Cantaloupe",
+          "amount": "58 mg per cup"
+        },
+        {
+          "food": "Green bell pepper",
+          "amount": "120 mg per cup"
+        },
+        {
+          "food": "Tomato",
+          "amount": "23 mg per tomato"
+        },
+        {
+          "food": "Snow peas",
+          "amount": "38 mg per cup"
+        },
+        {
+          "food": "Bok choy",
+          "amount": "44 mg per cup"
+        },
+        {
+          "food": "Lychee",
+          "amount": "136 mg per cup"
+        },
+        {
+          "food": "Persimmon",
+          "amount": "66 mg per fruit"
+        },
+        {
+          "food": "Black currants",
+          "amount": "203 mg per cup"
+        },
+        {
+          "food": "Thyme (fresh)",
+          "amount": "45 mg per oz"
+        },
+        {
+          "food": "Parsley",
+          "amount": "79 mg per cup"
+        },
+        {
+          "food": "Mustard greens",
+          "amount": "39 mg per cup"
+        },
+        {
+          "food": "Kohlrabi",
+          "amount": "83 mg per cup"
+        },
+        {
+          "food": "Clementine",
+          "amount": "36 mg per fruit"
+        },
+        {
+          "food": "Turnip greens",
+          "amount": "60 mg per cup"
+        },
+        {
+          "food": "Acerola cherries",
+          "amount": "1644 mg per cup"
+        }
+      ]
+    },
+    {
+      "name": "Vitamin D",
+      "rda": "15 mcg (600 IU)",
+      "category": "Fat-Soluble Vitamin",
+      "benefits": "Bone health, calcium absorption, immune function",
+      "top_foods": [
+        {
+          "food": "Cod liver oil",
+          "amount": "34 mcg per tbsp"
+        },
+        {
+          "food": "Trout (rainbow)",
+          "amount": "16.2 mcg per 3 oz"
+        },
+        {
+          "food": "Salmon (sockeye)",
+          "amount": "14.2 mcg per 3 oz"
+        },
+        {
+          "food": "Mushrooms (UV-exposed)",
+          "amount": "9.2 mcg per cup"
+        },
+        {
+          "food": "Fortified milk",
+          "amount": "2.9 mcg per cup"
+        },
+        {
+          "food": "Fortified soy milk",
+          "amount": "2.9 mcg per cup"
+        },
+        {
+          "food": "Fortified orange juice",
+          "amount": "2.5 mcg per cup"
+        },
+        {
+          "food": "Sardines (canned)",
+          "amount": "1.2 mcg per 3 oz"
+        },
+        {
+          "food": "Fortified cereal",
+          "amount": "2.0 mcg per serving"
+        },
+        {
+          "food": "Egg yolk",
+          "amount": "1.1 mcg per 2 eggs"
+        },
+        {
+          "food": "Tuna (canned)",
+          "amount": "1.0 mcg per 3 oz"
+        },
+        {
+          "food": "Fortified yogurt",
+          "amount": "2.0 mcg per cup"
+        },
+        {
+          "food": "Halibut",
+          "amount": "4.9 mcg per 3 oz"
+        },
+        {
+          "food": "Mackerel",
+          "amount": "16.1 mcg per 3 oz"
+        },
+        {
+          "food": "Herring",
+          "amount": "4.2 mcg per 3 oz"
+        },
+        {
+          "food": "Fortified almond milk",
+          "amount": "2.4 mcg per cup"
+        },
+        {
+          "food": "Swiss cheese",
+          "amount": "0.2 mcg per oz"
+        },
+        {
+          "food": "Beef liver",
+          "amount": "1.2 mcg per 3 oz"
+        },
+        {
+          "food": "Fortified tofu",
+          "amount": "2.5 mcg per serving"
+        },
+        {
+          "food": "Swordfish",
+          "amount": "14.1 mcg per 3 oz"
+        },
+        {
+          "food": "Canned tuna in oil",
+          "amount": "5.7 mcg per 3 oz"
+        },
+        {
+          "food": "Shiitake mushrooms (dried)",
+          "amount": "12.6 mcg per cup"
+        },
+        {
+          "food": "Portobello mushrooms (UV)",
+          "amount": "13.1 mcg per cup"
+        },
+        {
+          "food": "Chanterelle mushrooms",
+          "amount": "3.8 mcg per cup"
+        },
+        {
+          "food": "Fortified rice milk",
+          "amount": "2.4 mcg per cup"
+        },
+        {
+          "food": "Fortified coconut milk",
+          "amount": "2.5 mcg per cup"
+        },
+        {
+          "food": "Pork",
+          "amount": "0.6 mcg per 3 oz"
+        },
+        {
+          "food": "Caviar",
+          "amount": "5.6 mcg per oz"
+        },
+        {
+          "food": "Rockfish",
+          "amount": "7.5 mcg per 3 oz"
+        },
+        {
+          "food": "Eel",
+          "amount": "23.3 mcg per 3 oz"
+        }
+      ]
+    },
+    {
+      "name": "Vitamin E",
+      "rda": "15 mg",
+      "category": "Fat-Soluble Vitamin",
+      "benefits": "Antioxidant, immune function, skin health",
+      "top_foods": [
+        {
+          "food": "Sunflower seeds",
+          "amount": "7.4 mg per oz"
+        },
+        {
+          "food": "Almonds",
+          "amount": "7.3 mg per oz"
+        },
+        {
+          "food": "Wheat germ oil",
+          "amount": "20.3 mg per tbsp"
+        },
+        {
+          "food": "Hazelnuts",
+          "amount": "4.3 mg per oz"
+        },
+        {
+          "food": "Peanut butter",
+          "amount": "2.9 mg per 2 tbsp"
+        },
+        {
+          "food": "Spinach (cooked)",
+          "amount": "3.7 mg per cup"
+        },
+        {
+          "food": "Broccoli (cooked)",
+          "amount": "2.3 mg per cup"
+        },
+        {
+          "food": "Avocado",
+          "amount": "2.7 mg per avocado"
+        },
+        {
+          "food": "Mango",
+          "amount": "1.5 mg per cup"
+        },
+        {
+          "food": "Kiwi",
+          "amount": "2.6 mg per cup"
+        },
+        {
+          "food": "Butternut squash",
+          "amount": "2.6 mg per cup"
+        },
+        {
+          "food": "Red bell pepper",
+          "amount": "1.9 mg per cup"
+        },
+        {
+          "food": "Turnip greens",
+          "amount": "2.7 mg per cup"
+        },
+        {
+          "food": "Asparagus",
+          "amount": "2.7 mg per cup"
+        },
+        {
+          "food": "Swiss chard",
+          "amount": "3.3 mg per cup"
+        },
+        {
+          "food": "Beet greens",
+          "amount": "2.6 mg per cup"
+        },
+        {
+          "food": "Collard greens",
+          "amount": "2.0 mg per cup"
+        },
+        {
+          "food": "Tomato",
+          "amount": "1.1 mg per cup"
+        },
+        {
+          "food": "Pine nuts",
+          "amount": "2.6 mg per oz"
+        },
+        {
+          "food": "Peanuts",
+          "amount": "2.4 mg per oz"
+        },
+        {
+          "food": "Safflower oil",
+          "amount": "4.6 mg per tbsp"
+        },
+        {
+          "food": "Sunflower oil",
+          "amount": "5.6 mg per tbsp"
+        },
+        {
+          "food": "Almond oil",
+          "amount": "5.3 mg per tbsp"
+        },
+        {
+          "food": "Grapeseed oil",
+          "amount": "3.9 mg per tbsp"
+        },
+        {
+          "food": "Blackberries",
+          "amount": "1.7 mg per cup"
+        },
+        {
+          "food": "Paprika",
+          "amount": "2.1 mg per tbsp"
+        },
+        {
+          "food": "Cayenne pepper",
+          "amount": "0.8 mg per tbsp"
+        },
+        {
+          "food": "Mustard greens",
+          "amount": "1.8 mg per cup"
+        },
+        {
+          "food": "Apricots (dried)",
+          "amount": "2.2 mg per cup"
+        },
+        {
+          "food": "Brazil nuts",
+          "amount": "1.6 mg per oz"
+        }
+      ]
+    },
+    {
+      "name": "Vitamin K",
+      "rda": "90 mcg",
+      "category": "Fat-Soluble Vitamin",
+      "benefits": "Blood clotting, bone health",
+      "top_foods": [
+        {
+          "food": "Kale (cooked)",
+          "amount": "1062 mcg per cup"
+        },
+        {
+          "food": "Collard greens",
+          "amount": "836 mcg per cup"
+        },
+        {
+          "food": "Spinach (cooked)",
+          "amount": "888 mcg per cup"
+        },
+        {
+          "food": "Turnip greens",
+          "amount": "529 mcg per cup"
+        },
+        {
+          "food": "Beet greens",
+          "amount": "697 mcg per cup"
+        },
+        {
+          "food": "Mustard greens",
+          "amount": "419 mcg per cup"
+        },
+        {
+          "food": "Swiss chard",
+          "amount": "299 mcg per cup"
+        },
+        {
+          "food": "Broccoli (cooked)",
+          "amount": "220 mcg per cup"
+        },
+        {
+          "food": "Brussels sprouts",
+          "amount": "218 mcg per cup"
+        },
+        {
+          "food": "Cabbage",
+          "amount": "163 mcg per cup"
+        },
+        {
+          "food": "Asparagus",
+          "amount": "91 mcg per cup"
+        },
+        {
+          "food": "Kiwi",
+          "amount": "72 mcg per cup"
+        },
+        {
+          "food": "Avocado",
+          "amount": "42 mcg per avocado"
+        },
+        {
+          "food": "Green beans",
+          "amount": "60 mcg per cup"
+        },
+        {
+          "food": "Edamame",
+          "amount": "41 mcg per cup"
+        },
+        {
+          "food": "Okra",
+          "amount": "64 mcg per cup"
+        },
+        {
+          "food": "Prunes",
+          "amount": "104 mcg per cup"
+        },
+        {
+          "food": "Blueberries",
+          "amount": "29 mcg per cup"
+        },
+        {
+          "food": "Grapes",
+          "amount": "22 mcg per cup"
+        },
+        {
+          "food": "Pomegranate",
+          "amount": "36 mcg per cup"
+        },
+        {
+          "food": "Parsley (fresh)",
+          "amount": "984 mcg per cup"
+        },
+        {
+          "food": "Basil (fresh)",
+          "amount": "415 mcg per cup"
+        },
+        {
+          "food": "Cilantro",
+          "amount": "310 mcg per cup"
+        },
+        {
+          "food": "Endive",
+          "amount": "231 mcg per cup"
+        },
+        {
+          "food": "Celery",
+          "amount": "29.6 mcg per cup"
+        },
+        {
+          "food": "Scallions",
+          "amount": "207 mcg per cup"
+        },
+        {
+          "food": "Watercress",
+          "amount": "312 mcg per cup"
+        },
+        {
+          "food": "Lettuce (red leaf)",
+          "amount": "149 mcg per cup"
+        },
+        {
+          "food": "Fennel",
+          "amount": "23.8 mcg per cup"
+        },
+        {
+          "food": "Natto (fermented soybeans)",
+          "amount": "850 mcg per 3 oz"
+        }
+      ]
+    }
+  ],
+  "minerals": [
+    {
+      "name": "Calcium",
+      "rda": "1000 mg",
+      "category": "Major Mineral",
+      "benefits": "Bone health, muscle function, nerve transmission",
+      "top_foods": [
+        {
+          "food": "Yogurt (plain)",
+          "amount": "296 mg per cup"
+        },
+        {
+          "food": "Milk",
+          "amount": "305 mg per cup"
+        },
+        {
+          "food": "Cheese (cheddar)",
+          "amount": "307 mg per 1.5 oz"
+        },
+        {
+          "food": "Sardines (with bones)",
+          "amount": "325 mg per 3 oz"
+        },
+        {
+          "food": "Fortified orange juice",
+          "amount": "349 mg per cup"
+        },
+        {
+          "food": "Tofu (calcium-set)",
+          "amount": "434 mg per cup"
+        },
+        {
+          "food": "Salmon (with bones)",
+          "amount": "181 mg per 3 oz"
+        },
+        {
+          "food": "Collard greens",
+          "amount": "268 mg per cup"
+        },
+        {
+          "food": "Spinach (cooked)",
+          "amount": "245 mg per cup"
+        },
+        {
+          "food": "Fortified cereal",
+          "amount": "236 mg per serving"
+        },
+        {
+          "food": "Fortified soy milk",
+          "amount": "299 mg per cup"
+        },
+        {
+          "food": "Fortified almond milk",
+          "amount": "451 mg per cup"
+        },
+        {
+          "food": "Kale (cooked)",
+          "amount": "177 mg per cup"
+        },
+        {
+          "food": "Bok choy",
+          "amount": "158 mg per cup"
+        },
+        {
+          "food": "Figs (dried)",
+          "amount": "241 mg per cup"
+        },
+        {
+          "food": "White beans",
+          "amount": "161 mg per cup"
+        },
+        {
+          "food": "Turnip greens",
+          "amount": "197 mg per cup"
+        },
+        {
+          "food": "Okra",
+          "amount": "123 mg per cup"
+        },
+        {
+          "food": "Almonds",
+          "amount": "76 mg per oz"
+        },
+        {
+          "food": "Edamame",
+          "amount": "98 mg per cup"
+        },
+        {
+          "food": "Mozzarella cheese",
+          "amount": "222 mg per 1.5 oz"
+        },
+        {
+          "food": "Ricotta cheese",
+          "amount": "335 mg per cup"
+        },
+        {
+          "food": "Parmesan cheese",
+          "amount": "336 mg per 1.5 oz"
+        },
+        {
+          "food": "Swiss cheese",
+          "amount": "224 mg per oz"
+        },
+        {
+          "food": "Fortified rice milk",
+          "amount": "283 mg per cup"
+        },
+        {
+          "food": "Blackstrap molasses",
+          "amount": "400 mg per 2 tbsp"
+        },
+        {
+          "food": "Natto",
+          "amount": "380 mg per cup"
+        },
+        {
+          "food": "Amaranth (cooked)",
+          "amount": "116 mg per cup"
+        },
+        {
+          "food": "Sesame seeds",
+          "amount": "280 mg per oz"
+        },
+        {
+          "food": "Chia seeds",
+          "amount": "179 mg per oz"
+        }
+      ]
+    },
+    {
+      "name": "Iron",
+      "rda": "18 mg",
+      "category": "Major Mineral",
+      "benefits": "Oxygen transport, energy production",
+      "top_foods": [
+        {
+          "food": "Fortified breakfast cereal",
+          "amount": "18 mg per serving"
+        },
+        {
+          "food": "Oysters",
+          "amount": "8 mg per 3 oz"
+        },
+        {
+          "food": "White beans",
+          "amount": "8 mg per cup"
+        },
+        {
+          "food": "Beef liver",
+          "amount": "5.2 mg per 3 oz"
+        },
+        {
+          "food": "Lentils",
+          "amount": "6.6 mg per cup"
+        },
+        {
+          "food": "Spinach (cooked)",
+          "amount": "6.4 mg per cup"
+        },
+        {
+          "food": "Tofu (firm)",
+          "amount": "6.6 mg per cup"
+        },
+        {
+          "food": "Chickpeas",
+          "amount": "4.7 mg per cup"
+        },
+        {
+          "food": "Dark chocolate",
+          "amount": "3.4 mg per oz"
+        },
+        {
+          "food": "Kidney beans",
+          "amount": "5.2 mg per cup"
+        },
+        {
+          "food": "Sardines",
+          "amount": "2.9 mg per 3 oz"
+        },
+        {
+          "food": "Cashews",
+          "amount": "1.9 mg per oz"
+        },
+        {
+          "food": "Beef (ground)",
+          "amount": "2.7 mg per 3 oz"
+        },
+        {
+          "food": "Pumpkin seeds",
+          "amount": "4.2 mg per oz"
+        },
+        {
+          "food": "Turkey (dark meat)",
+          "amount": "2.0 mg per 3 oz"
+        },
+        {
+          "food": "Quinoa",
+          "amount": "2.8 mg per cup"
+        },
+        {
+          "food": "Prune juice",
+          "amount": "3.0 mg per cup"
+        },
+        {
+          "food": "Baked potato (with skin)",
+          "amount": "1.9 mg per potato"
+        },
+        {
+          "food": "Swiss chard",
+          "amount": "4.0 mg per cup"
+        },
+        {
+          "food": "Tomatoes (canned)",
+          "amount": "2.4 mg per cup"
+        },
+        {
+          "food": "Blackstrap molasses",
+          "amount": "7.0 mg per 2 tbsp"
+        },
+        {
+          "food": "Spirulina",
+          "amount": "8.0 mg per oz"
+        },
+        {
+          "food": "Black beans",
+          "amount": "3.6 mg per cup"
+        },
+        {
+          "food": "Soybeans",
+          "amount": "8.8 mg per cup"
+        },
+        {
+          "food": "Lima beans",
+          "amount": "4.5 mg per cup"
+        },
+        {
+          "food": "Sesame seeds",
+          "amount": "4.1 mg per oz"
+        },
+        {
+          "food": "Hemp seeds",
+          "amount": "2.4 mg per 2 tbsp"
+        },
+        {
+          "food": "Venison",
+          "amount": "4.5 mg per 3 oz"
+        },
+        {
+          "food": "Amaranth (cooked)",
+          "amount": "5.2 mg per cup"
+        },
+        {
+          "food": "Pine nuts",
+          "amount": "1.6 mg per oz"
+        }
+      ]
+    },
+    {
+      "name": "Magnesium",
+      "rda": "320 mg",
+      "category": "Major Mineral",
+      "benefits": "Muscle and nerve function, bone health, energy production",
+      "top_foods": [
+        {
+          "food": "Pumpkin seeds",
+          "amount": "156 mg per oz"
+        },
+        {
+          "food": "Almonds",
+          "amount": "76 mg per oz"
+        },
+        {
+          "food": "Spinach (cooked)",
+          "amount": "157 mg per cup"
+        },
+        {
+          "food": "Cashews",
+          "amount": "74 mg per oz"
+        },
+        {
+          "food": "Black beans",
+          "amount": "120 mg per cup"
+        },
+        {
+          "food": "Edamame",
+          "amount": "99 mg per cup"
+        },
+        {
+          "food": "Peanut butter",
+          "amount": "49 mg per 2 tbsp"
+        },
+        {
+          "food": "Whole wheat bread",
+          "amount": "46 mg per 2 slices"
+        },
+        {
+          "food": "Avocado",
+          "amount": "58 mg per avocado"
+        },
+        {
+          "food": "Brown rice",
+          "amount": "86 mg per cup"
+        },
+        {
+          "food": "Salmon",
+          "amount": "53 mg per 3 oz"
+        },
+        {
+          "food": "Halibut",
+          "amount": "91 mg per 3 oz"
+        },
+        {
+          "food": "Dark chocolate",
+          "amount": "64 mg per oz"
+        },
+        {
+          "food": "Swiss chard",
+          "amount": "150 mg per cup"
+        },
+        {
+          "food": "Lima beans",
+          "amount": "81 mg per cup"
+        },
+        {
+          "food": "Quinoa",
+          "amount": "118 mg per cup"
+        },
+        {
+          "food": "Tofu",
+          "amount": "37 mg per 3 oz"
+        },
+        {
+          "food": "Banana",
+          "amount": "32 mg per banana"
+        },
+        {
+          "food": "Figs (dried)",
+          "amount": "101 mg per cup"
+        },
+        {
+          "food": "Mackerel",
+          "amount": "82 mg per 3 oz"
+        },
+        {
+          "food": "Brazil nuts",
+          "amount": "107 mg per oz"
+        },
+        {
+          "food": "Sunflower seeds",
+          "amount": "37 mg per oz"
+        },
+        {
+          "food": "Flaxseeds",
+          "amount": "110 mg per oz"
+        },
+        {
+          "food": "Sesame seeds",
+          "amount": "101 mg per oz"
+        },
+        {
+          "food": "Amaranth (cooked)",
+          "amount": "160 mg per cup"
+        },
+        {
+          "food": "Teff (cooked)",
+          "amount": "123 mg per cup"
+        },
+        {
+          "food": "Artichoke",
+          "amount": "77 mg per artichoke"
+        },
+        {
+          "food": "Okra",
+          "amount": "57 mg per cup"
+        },
+        {
+          "food": "Hemp seeds",
+          "amount": "70 mg per 2 tbsp"
+        },
+        {
+          "food": "Buckwheat",
+          "amount": "86 mg per cup"
+        }
+      ]
+    },
+    {
+      "name": "Zinc",
+      "rda": "8 mg",
+      "category": "Trace Mineral",
+      "benefits": "Immune function, wound healing, DNA synthesis",
+      "top_foods": [
+        {
+          "food": "Oysters",
+          "amount": "74 mg per 3 oz"
+        },
+        {
+          "food": "Beef (chuck roast)",
+          "amount": "7.0 mg per 3 oz"
+        },
+        {
+          "food": "Crab",
+          "amount": "6.5 mg per 3 oz"
+        },
+        {
+          "food": "Fortified breakfast cereal",
+          "amount": "3.8 mg per serving"
+        },
+        {
+          "food": "Lobster",
+          "amount": "3.4 mg per 3 oz"
+        },
+        {
+          "food": "Pork chop",
+          "amount": "2.9 mg per 3 oz"
+        },
+        {
+          "food": "Baked beans",
+          "amount": "2.9 mg per cup"
+        },
+        {
+          "food": "Chicken (dark meat)",
+          "amount": "2.4 mg per 3 oz"
+        },
+        {
+          "food": "Pumpkin seeds",
+          "amount": "2.2 mg per oz"
+        },
+        {
+          "food": "Cashews",
+          "amount": "1.6 mg per oz"
+        },
+        {
+          "food": "Chickpeas",
+          "amount": "2.5 mg per cup"
+        },
+        {
+          "food": "Yogurt (plain)",
+          "amount": "1.3 mg per cup"
+        },
+        {
+          "food": "Oatmeal",
+          "amount": "1.3 mg per cup"
+        },
+        {
+          "food": "Swiss cheese",
+          "amount": "1.2 mg per oz"
+        },
+        {
+          "food": "Milk",
+          "amount": "1.0 mg per cup"
+        },
+        {
+          "food": "Almonds",
+          "amount": "0.9 mg per oz"
+        },
+        {
+          "food": "Kidney beans",
+          "amount": "1.8 mg per cup"
+        },
+        {
+          "food": "Lentils",
+          "amount": "2.5 mg per cup"
+        },
+        {
+          "food": "Turkey (dark meat)",
+          "amount": "3.8 mg per 3 oz"
+        },
+        {
+          "food": "Hemp seeds",
+          "amount": "3.0 mg per 3 tbsp"
+        },
+        {
+          "food": "Beef liver",
+          "amount": "4.5 mg per 3 oz"
+        },
+        {
+          "food": "Lamb",
+          "amount": "4.2 mg per 3 oz"
+        },
+        {
+          "food": "Sesame seeds",
+          "amount": "2.8 mg per oz"
+        },
+        {
+          "food": "Pine nuts",
+          "amount": "1.8 mg per oz"
+        },
+        {
+          "food": "Pecans",
+          "amount": "1.3 mg per oz"
+        },
+        {
+          "food": "Sunflower seeds",
+          "amount": "1.5 mg per oz"
+        },
+        {
+          "food": "Quinoa",
+          "amount": "2.0 mg per cup"
+        },
+        {
+          "food": "Shiitake mushrooms",
+          "amount": "1.0 mg per cup"
+        },
+        {
+          "food": "Black beans",
+          "amount": "1.9 mg per cup"
+        },
+        {
+          "food": "Mozzarella cheese",
+          "amount": "0.9 mg per oz"
+        }
+      ]
+    },
+    {
+      "name": "Potassium",
+      "rda": "2600 mg",
+      "category": "Major Mineral",
+      "benefits": "Blood pressure regulation, fluid balance, nerve function",
+      "top_foods": [
+        {
+          "food": "Baked potato (with skin)",
+          "amount": "926 mg per potato"
+        },
+        {
+          "food": "Prune juice",
+          "amount": "707 mg per cup"
+        },
+        {
+          "food": "Dried apricots",
+          "amount": "1511 mg per cup"
+        },
+        {
+          "food": "Acorn squash",
+          "amount": "896 mg per cup"
+        },
+        {
+          "food": "Spinach (cooked)",
+          "amount": "839 mg per cup"
+        },
+        {
+          "food": "Sweet potato",
+          "amount": "542 mg per potato"
+        },
+        {
+          "food": "White beans",
+          "amount": "1004 mg per cup"
+        },
+        {
+          "food": "Yogurt (plain)",
+          "amount": "573 mg per cup"
+        },
+        {
+          "food": "Salmon",
+          "amount": "534 mg per 3 oz"
+        },
+        {
+          "food": "Avocado",
+          "amount": "975 mg per avocado"
+        },
+        {
+          "food": "Banana",
+          "amount": "422 mg per banana"
+        },
+        {
+          "food": "Cantaloupe",
+          "amount": "473 mg per cup"
+        },
+        {
+          "food": "Lima beans",
+          "amount": "955 mg per cup"
+        },
+        {
+          "food": "Tomato sauce",
+          "amount": "728 mg per cup"
+        },
+        {
+          "food": "Orange juice",
+          "amount": "496 mg per cup"
+        },
+        {
+          "food": "Milk",
+          "amount": "366 mg per cup"
+        },
+        {
+          "food": "Halibut",
+          "amount": "490 mg per 3 oz"
+        },
+        {
+          "food": "Tuna",
+          "amount": "484 mg per 3 oz"
+        },
+        {
+          "food": "Mushrooms (white)",
+          "amount": "428 mg per cup"
+        },
+        {
+          "food": "Beet greens",
+          "amount": "1309 mg per cup"
+        },
+        {
+          "food": "Swiss chard",
+          "amount": "961 mg per cup"
+        },
+        {
+          "food": "Black beans",
+          "amount": "611 mg per cup"
+        },
+        {
+          "food": "Edamame",
+          "amount": "676 mg per cup"
+        },
+        {
+          "food": "Rockfish",
+          "amount": "442 mg per 3 oz"
+        },
+        {
+          "food": "Winter squash",
+          "amount": "896 mg per cup"
+        },
+        {
+          "food": "Clams",
+          "amount": "534 mg per 3 oz"
+        },
+        {
+          "food": "Papaya",
+          "amount": "360 mg per cup"
+        },
+        {
+          "food": "Raisins",
+          "amount": "1089 mg per cup"
+        },
+        {
+          "food": "Dates",
+          "amount": "696 mg per cup"
+        },
+        {
+          "food": "Coconut water",
+          "amount": "600 mg per cup"
+        }
+      ]
+    },
+    {
+      "name": "Selenium",
+      "rda": "55 mcg",
+      "category": "Trace Mineral",
+      "benefits": "Antioxidant, thyroid function, immune health",
+      "top_foods": [
+        {
+          "food": "Brazil nuts",
+          "amount": "544 mcg per oz"
+        },
+        {
+          "food": "Tuna (yellowfin)",
+          "amount": "92 mcg per 3 oz"
+        },
+        {
+          "food": "Halibut",
+          "amount": "47 mcg per 3 oz"
+        },
+        {
+          "food": "Sardines",
+          "amount": "45 mcg per 3 oz"
+        },
+        {
+          "food": "Ham",
+          "amount": "42 mcg per 3 oz"
+        },
+        {
+          "food": "Shrimp",
+          "amount": "42 mcg per 3 oz"
+        },
+        {
+          "food": "Beef",
+          "amount": "33 mcg per 3 oz"
+        },
+        {
+          "food": "Turkey",
+          "amount": "31 mcg per 3 oz"
+        },
+        {
+          "food": "Chicken breast",
+          "amount": "22 mcg per 3 oz"
+        },
+        {
+          "food": "Cottage cheese",
+          "amount": "20 mcg per cup"
+        },
+        {
+          "food": "Brown rice",
+          "amount": "19 mcg per cup"
+        },
+        {
+          "food": "Eggs",
+          "amount": "30 mcg per 2 eggs"
+        },
+        {
+          "food": "Sunflower seeds",
+          "amount": "19 mcg per oz"
+        },
+        {
+          "food": "Baked beans",
+          "amount": "13 mcg per cup"
+        },
+        {
+          "food": "Mushrooms",
+          "amount": "12 mcg per cup"
+        },
+        {
+          "food": "Oatmeal",
+          "amount": "13 mcg per cup"
+        },
+        {
+          "food": "Whole wheat bread",
+          "amount": "13 mcg per slice"
+        },
+        {
+          "food": "Lentils",
+          "amount": "6 mcg per cup"
+        },
+        {
+          "food": "Cashews",
+          "amount": "5 mcg per oz"
+        },
+        {
+          "food": "Spinach (cooked)",
+          "amount": "11 mcg per cup"
+        },
+        {
+          "food": "Pork",
+          "amount": "39 mcg per 3 oz"
+        },
+        {
+          "food": "Beef liver",
+          "amount": "31 mcg per 3 oz"
+        },
+        {
+          "food": "Lamb",
+          "amount": "30 mcg per 3 oz"
+        },
+        {
+          "food": "Cod",
+          "amount": "40 mcg per 3 oz"
+        },
+        {
+          "food": "Oysters",
+          "amount": "53 mcg per 3 oz"
+        },
+        {
+          "food": "Mackerel",
+          "amount": "46 mcg per 3 oz"
+        },
+        {
+          "food": "Chia seeds",
+          "amount": "15 mcg per oz"
+        },
+        {
+          "food": "Whole grain pasta",
+          "amount": "19 mcg per cup"
+        },
+        {
+          "food": "Barley (cooked)",
+          "amount": "14 mcg per cup"
+        },
+        {
+          "food": "Tofu",
+          "amount": "10 mcg per cup"
+        }
+      ]
+    },
+    {
+      "name": "Iodine",
+      "rda": "150 mcg",
+      "category": "Trace Mineral",
+      "benefits": "Thyroid hormone production, metabolism",
+      "top_foods": [
+        {
+          "food": "Seaweed (kelp)",
+          "amount": "2000 mcg per sheet"
+        },
+        {
+          "food": "Cod",
+          "amount": "99 mcg per 3 oz"
+        },
+        {
+          "food": "Iodized salt",
+          "amount": "71 mcg per 1/4 tsp"
+        },
+        {
+          "food": "Shrimp",
+          "amount": "35 mcg per 3 oz"
+        },
+        {
+          "food": "Tuna (canned)",
+          "amount": "17 mcg per 3 oz"
+        },
+        {
+          "food": "Eggs",
+          "amount": "48 mcg per 2 eggs"
+        },
+        {
+          "food": "Prunes",
+          "amount": "13 mcg per 5 prunes"
+        },
+        {
+          "food": "Navy beans",
+          "amount": "32 mcg per cup"
+        },
+        {
+          "food": "Milk",
+          "amount": "56 mcg per cup"
+        },
+        {
+          "food": "Yogurt (plain)",
+          "amount": "75 mcg per cup"
+        },
+        {
+          "food": "Turkey breast",
+          "amount": "34 mcg per 3 oz"
+        },
+        {
+          "food": "Cheese (cheddar)",
+          "amount": "12 mcg per oz"
+        },
+        {
+          "food": "Potato (baked)",
+          "amount": "60 mcg per potato"
+        },
+        {
+          "food": "Cranberries",
+          "amount": "400 mcg per cup"
+        },
+        {
+          "food": "Strawberries",
+          "amount": "13 mcg per cup"
+        },
+        {
+          "food": "Corn",
+          "amount": "14 mcg per cup"
+        },
+        {
+          "food": "Lima beans",
+          "amount": "16 mcg per cup"
+        },
+        {
+          "food": "Green beans",
+          "amount": "3 mcg per cup"
+        },
+        {
+          "food": "Banana",
+          "amount": "3 mcg per banana"
+        },
+        {
+          "food": "Bread (white, enriched)",
+          "amount": "11 mcg per slice"
+        },
+        {
+          "food": "Wakame (seaweed)",
+          "amount": "80 mcg per tbsp"
+        },
+        {
+          "food": "Nori (seaweed)",
+          "amount": "16 mcg per sheet"
+        },
+        {
+          "food": "Haddock",
+          "amount": "104 mcg per 3 oz"
+        },
+        {
+          "food": "Pollack",
+          "amount": "92 mcg per 3 oz"
+        },
+        {
+          "food": "Scallops",
+          "amount": "27 mcg per 3 oz"
+        },
+        {
+          "food": "Lobster",
+          "amount": "100 mcg per 3 oz"
+        },
+        {
+          "food": "Oysters",
+          "amount": "93 mcg per 3 oz"
+        },
+        {
+          "food": "Sardines (canned)",
+          "amount": "20 mcg per 3 oz"
+        },
+        {
+          "food": "Swiss cheese",
+          "amount": "15 mcg per oz"
+        },
+        {
+          "food": "Mozzarella cheese",
+          "amount": "10 mcg per oz"
+        }
+      ]
+    },
+    {
+      "name": "Phosphorus",
+      "rda": "700 mg",
+      "category": "Major Mineral",
+      "benefits": "Bone health, energy production, cell function",
+      "top_foods": [
+        {
+          "food": "Pumpkin seeds",
+          "amount": "676 mg per oz"
+        },
+        {
+          "food": "Salmon",
+          "amount": "252 mg per 3 oz"
+        },
+        {
+          "food": "Chicken breast",
+          "amount": "245 mg per 3 oz"
+        },
+        {
+          "food": "Turkey",
+          "amount": "230 mg per 3 oz"
+        },
+        {
+          "food": "Beef",
+          "amount": "213 mg per 3 oz"
+        },
+        {
+          "food": "Lentils",
+          "amount": "356 mg per cup"
+        },
+        {
+          "food": "Almonds",
+          "amount": "137 mg per oz"
+        },
+        {
+          "food": "Yogurt (plain)",
+          "amount": "233 mg per cup"
+        },
+        {
+          "food": "Milk",
+          "amount": "247 mg per cup"
+        },
+        {
+          "food": "Cheese (cheddar)",
+          "amount": "145 mg per oz"
+        },
+        {
+          "food": "Tofu (firm)",
+          "amount": "282 mg per cup"
+        },
+        {
+          "food": "Quinoa",
+          "amount": "281 mg per cup"
+        },
+        {
+          "food": "Brown rice",
+          "amount": "150 mg per cup"
+        },
+        {
+          "food": "Oatmeal",
+          "amount": "180 mg per cup"
+        },
+        {
+          "food": "Sunflower seeds",
+          "amount": "370 mg per oz"
+        },
+        {
+          "food": "Pork chop",
+          "amount": "209 mg per 3 oz"
+        },
+        {
+          "food": "Tuna",
+          "amount": "215 mg per 3 oz"
+        },
+        {
+          "food": "Halibut",
+          "amount": "242 mg per 3 oz"
+        },
+        {
+          "food": "Cashews",
+          "amount": "168 mg per oz"
+        },
+        {
+          "food": "Eggs",
+          "amount": "196 mg per 2 eggs"
+        },
+        {
+          "food": "Sardines",
+          "amount": "417 mg per 3 oz"
+        },
+        {
+          "food": "Scallops",
+          "amount": "297 mg per 3 oz"
+        },
+        {
+          "food": "Hemp seeds",
+          "amount": "405 mg per oz"
+        },
+        {
+          "food": "Chia seeds",
+          "amount": "270 mg per oz"
+        },
+        {
+          "food": "Brazil nuts",
+          "amount": "206 mg per oz"
+        },
+        {
+          "food": "Flaxseeds",
+          "amount": "180 mg per oz"
+        },
+        {
+          "food": "Beef liver",
+          "amount": "400 mg per 3 oz"
+        },
+        {
+          "food": "Soybeans",
+          "amount": "421 mg per cup"
+        },
+        {
+          "food": "Kidney beans",
+          "amount": "251 mg per cup"
+        },
+        {
+          "food": "Black beans",
+          "amount": "241 mg per cup"
+        }
+      ]
+    },
+    {
+      "name": "Copper",
+      "rda": "900 mcg",
+      "category": "Trace Mineral",
+      "benefits": "Iron metabolism, connective tissue formation",
+      "top_foods": [
+        {
+          "food": "Beef liver",
+          "amount": "12102 mcg per 3 oz"
+        },
+        {
+          "food": "Oysters",
+          "amount": "7600 mcg per 3 oz"
+        },
+        {
+          "food": "Crab",
+          "amount": "663 mcg per 3 oz"
+        },
+        {
+          "food": "Cashews",
+          "amount": "622 mcg per oz"
+        },
+        {
+          "food": "Sunflower seeds",
+          "amount": "519 mcg per oz"
+        },
+        {
+          "food": "Hazelnuts",
+          "amount": "496 mcg per oz"
+        },
+        {
+          "food": "Almonds",
+          "amount": "292 mcg per oz"
+        },
+        {
+          "food": "Lentils",
+          "amount": "497 mcg per cup"
+        },
+        {
+          "food": "Shiitake mushrooms",
+          "amount": "1299 mcg per cup"
+        },
+        {
+          "food": "Dark chocolate",
+          "amount": "501 mcg per oz"
+        },
+        {
+          "food": "Chickpeas",
+          "amount": "577 mcg per cup"
+        },
+        {
+          "food": "Avocado",
+          "amount": "380 mcg per avocado"
+        },
+        {
+          "food": "Sesame seeds",
+          "amount": "1457 mcg per oz"
+        },
+        {
+          "food": "Tofu",
+          "amount": "398 mcg per cup"
+        },
+        {
+          "food": "Lobster",
+          "amount": "1672 mcg per 3 oz"
+        },
+        {
+          "food": "Squid",
+          "amount": "2030 mcg per 3 oz"
+        },
+        {
+          "food": "Quinoa",
+          "amount": "355 mcg per cup"
+        },
+        {
+          "food": "Swiss chard",
+          "amount": "288 mcg per cup"
+        },
+        {
+          "food": "Turnip greens",
+          "amount": "360 mcg per cup"
+        },
+        {
+          "food": "Spirulina",
+          "amount": "1720 mcg per oz"
+        },
+        {
+          "food": "Walnuts",
+          "amount": "477 mcg per oz"
+        },
+        {
+          "food": "Pecans",
+          "amount": "342 mcg per oz"
+        },
+        {
+          "food": "Peanuts",
+          "amount": "330 mcg per oz"
+        },
+        {
+          "food": "Asparagus",
+          "amount": "300 mcg per cup"
+        },
+        {
+          "food": "Spinach",
+          "amount": "314 mcg per cup"
+        },
+        {
+          "food": "Kale",
+          "amount": "299 mcg per cup"
+        },
+        {
+          "food": "Beet greens",
+          "amount": "365 mcg per cup"
+        },
+        {
+          "food": "Sunflower butter",
+          "amount": "290 mcg per 2 tbsp"
+        },
+        {
+          "food": "Cocoa powder",
+          "amount": "892 mcg per oz"
+        },
+        {
+          "food": "Black pepper",
+          "amount": "393 mcg per tbsp"
+        }
+      ]
+    },
+    {
+      "name": "Manganese",
+      "rda": "1.8 mg",
+      "category": "Trace Mineral",
+      "benefits": "Bone formation, metabolism, antioxidant function",
+      "top_foods": [
+        {
+          "food": "Mussels",
+          "amount": "5.8 mg per 3 oz"
+        },
+        {
+          "food": "Hazelnuts",
+          "amount": "1.7 mg per oz"
+        },
+        {
+          "food": "Pecans",
+          "amount": "1.3 mg per oz"
+        },
+        {
+          "food": "Pineapple",
+          "amount": "2.6 mg per cup"
+        },
+        {
+          "food": "Brown rice",
+          "amount": "2.1 mg per cup"
+        },
+        {
+          "food": "Oatmeal",
+          "amount": "1.3 mg per cup"
+        },
+        {
+          "food": "Chickpeas",
+          "amount": "1.7 mg per cup"
+        },
+        {
+          "food": "Spinach (cooked)",
+          "amount": "1.7 mg per cup"
+        },
+        {
+          "food": "Tofu",
+          "amount": "1.5 mg per cup"
+        },
+        {
+          "food": "Lima beans",
+          "amount": "0.9 mg per cup"
+        },
+        {
+          "food": "Pumpkin seeds",
+          "amount": "1.3 mg per oz"
+        },
+        {
+          "food": "Whole wheat bread",
+          "amount": "0.7 mg per slice"
+        },
+        {
+          "food": "Sweet potato",
+          "amount": "0.8 mg per cup"
+        },
+        {
+          "food": "Green tea",
+          "amount": "0.5 mg per cup"
+        },
+        {
+          "food": "Beet greens",
+          "amount": "0.7 mg per cup"
+        },
+        {
+          "food": "Black beans",
+          "amount": "0.8 mg per cup"
+        },
+        {
+          "food": "Quinoa",
+          "amount": "1.2 mg per cup"
+        },
+        {
+          "food": "Raspberries",
+          "amount": "0.8 mg per cup"
+        },
+        {
+          "food": "Blueberries",
+          "amount": "0.5 mg per cup"
+        },
+        {
+          "food": "Almonds",
+          "amount": "0.6 mg per oz"
+        },
+        {
+          "food": "Walnuts",
+          "amount": "0.9 mg per oz"
+        },
+        {
+          "food": "Cashews",
+          "amount": "0.5 mg per oz"
+        },
+        {
+          "food": "Clams",
+          "amount": "0.9 mg per 3 oz"
+        },
+        {
+          "food": "Oysters",
+          "amount": "1.0 mg per 3 oz"
+        },
+        {
+          "food": "Macadamia nuts",
+          "amount": "1.2 mg per oz"
+        },
+        {
+          "food": "Teff (cooked)",
+          "amount": "2.4 mg per cup"
+        },
+        {
+          "food": "Spelt (cooked)",
+          "amount": "1.3 mg per cup"
+        },
+        {
+          "food": "Rye bread",
+          "amount": "0.8 mg per slice"
+        },
+        {
+          "food": "Bulgur",
+          "amount": "1.1 mg per cup"
+        },
+        {
+          "food": "Cocoa powder",
+          "amount": "1.9 mg per oz"
+        }
+      ]
+    },
+    {
+      "name": "Chromium",
+      "rda": "25 mcg",
+      "category": "Trace Mineral",
+      "benefits": "Blood sugar regulation, metabolism",
+      "top_foods": [
+        {
+          "food": "Broccoli",
+          "amount": "11 mcg per cup"
+        },
+        {
+          "food": "Grape juice",
+          "amount": "8 mcg per cup"
+        },
+        {
+          "food": "Turkey breast",
+          "amount": "1.7 mcg per 3 oz"
+        },
+        {
+          "food": "Whole wheat bread",
+          "amount": "2.2 mcg per slice"
+        },
+        {
+          "food": "Green beans",
+          "amount": "1.1 mcg per cup"
+        },
+        {
+          "food": "Mashed potatoes",
+          "amount": "2.7 mcg per cup"
+        },
+        {
+          "food": "Beef",
+          "amount": "2 mcg per 3 oz"
+        },
+        {
+          "food": "Orange juice",
+          "amount": "2.2 mcg per cup"
+        },
+        {
+          "food": "Apple",
+          "amount": "1.4 mcg per apple"
+        },
+        {
+          "food": "Banana",
+          "amount": "1 mcg per banana"
+        },
+        {
+          "food": "Red wine",
+          "amount": "1-13 mcg per glass"
+        },
+        {
+          "food": "Egg",
+          "amount": "0.2 mcg per egg"
+        },
+        {
+          "food": "Tomatoes",
+          "amount": "1.8 mcg per cup"
+        },
+        {
+          "food": "Garlic",
+          "amount": "3.3 mcg per 3 cloves"
+        },
+        {
+          "food": "Basil",
+          "amount": "2 mcg per tbsp"
+        },
+        {
+          "food": "Brazil nuts",
+          "amount": "0.8 mcg per oz"
+        },
+        {
+          "food": "Corn",
+          "amount": "0.5 mcg per cup"
+        },
+        {
+          "food": "Mushrooms",
+          "amount": "0.4 mcg per cup"
+        },
+        {
+          "food": "Barley",
+          "amount": "13.2 mcg per cup"
+        },
+        {
+          "food": "Oats",
+          "amount": "1.3 mcg per cup"
+        },
+        {
+          "food": "English muffin (whole wheat)",
+          "amount": "3.6 mcg per muffin"
+        },
+        {
+          "food": "Pear",
+          "amount": "0.8 mcg per pear"
+        },
+        {
+          "food": "Peach",
+          "amount": "0.6 mcg per peach"
+        },
+        {
+          "food": "Pineapple juice",
+          "amount": "1.0 mcg per cup"
+        },
+        {
+          "food": "Cheddar cheese",
+          "amount": "0.4 mcg per oz"
+        },
+        {
+          "food": "Ham",
+          "amount": "1.3 mcg per 3 oz"
+        },
+        {
+          "food": "Chicken breast",
+          "amount": "1.0 mcg per 3 oz"
+        },
+        {
+          "food": "Brown rice",
+          "amount": "0.6 mcg per cup"
+        },
+        {
+          "food": "Onion",
+          "amount": "0.9 mcg per cup"
+        },
+        {
+          "food": "Lettuce",
+          "amount": "0.3 mcg per cup"
+        }
+      ]
+    },
+    {
+      "name": "Molybdenum",
+      "rda": "45 mcg",
+      "category": "Trace Mineral",
+      "benefits": "Enzyme function, metabolism",
+      "top_foods": [
+        {
+          "food": "Black-eyed peas",
+          "amount": "180 mcg per cup"
+        },
+        {
+          "food": "Lima beans",
+          "amount": "142 mcg per cup"
+        },
+        {
+          "food": "Lentils",
+          "amount": "148 mcg per cup"
+        },
+        {
+          "food": "Split peas",
+          "amount": "148 mcg per cup"
+        },
+        {
+          "food": "Kidney beans",
+          "amount": "132 mcg per cup"
+        },
+        {
+          "food": "Navy beans",
+          "amount": "196 mcg per cup"
+        },
+        {
+          "food": "Pinto beans",
+          "amount": "143 mcg per cup"
+        },
+        {
+          "food": "Almonds",
+          "amount": "46 mcg per oz"
+        },
+        {
+          "food": "Peanuts",
+          "amount": "42 mcg per oz"
+        },
+        {
+          "food": "Chestnuts",
+          "amount": "42 mcg per oz"
+        },
+        {
+          "food": "Oats",
+          "amount": "38 mcg per cup"
+        },
+        {
+          "food": "Yogurt",
+          "amount": "11 mcg per cup"
+        },
+        {
+          "food": "Eggs",
+          "amount": "18 mcg per 2 eggs"
+        },
+        {
+          "food": "Beef liver",
+          "amount": "132 mcg per 3 oz"
+        },
+        {
+          "food": "Potatoes",
+          "amount": "37 mcg per potato"
+        },
+        {
+          "food": "Whole wheat bread",
+          "amount": "10 mcg per slice"
+        },
+        {
+          "food": "Brown rice",
+          "amount": "25 mcg per cup"
+        },
+        {
+          "food": "Spinach",
+          "amount": "18 mcg per cup"
+        },
+        {
+          "food": "Cucumbers",
+          "amount": "16 mcg per cup"
+        },
+        {
+          "food": "Sunflower seeds",
+          "amount": "25 mcg per oz"
+        },
+        {
+          "food": "Chickpeas",
+          "amount": "145 mcg per cup"
+        },
+        {
+          "food": "Soybeans",
+          "amount": "178 mcg per cup"
+        },
+        {
+          "food": "Green peas",
+          "amount": "50 mcg per cup"
+        },
+        {
+          "food": "Barley (cooked)",
+          "amount": "34 mcg per cup"
+        },
+        {
+          "food": "Cashews",
+          "amount": "38 mcg per oz"
+        },
+        {
+          "food": "Walnuts",
+          "amount": "27 mcg per oz"
+        },
+        {
+          "food": "Pecans",
+          "amount": "33 mcg per oz"
+        },
+        {
+          "food": "Chicken liver",
+          "amount": "98 mcg per 3 oz"
+        },
+        {
+          "food": "Pork",
+          "amount": "22 mcg per 3 oz"
+        },
+        {
+          "food": "Carrots",
+          "amount": "12 mcg per cup"
+        }
+      ]
+    }
+  ]
+}

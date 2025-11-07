@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vitamins & Minerals Guide - Daily Nutrition for Adult Females</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>💊 Vitamins & Minerals Guide</h1>
+            <p class="subtitle">Complete nutritional reference for adult females with top food sources</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="intro-section">
+            <p>This guide provides comprehensive information on essential vitamins and minerals recommended for adult females (ages 19-50), including daily recommended values and the top 30 food sources for each nutrient. Data compiled from FDA, NIH, and WHO guidelines.</p>
+        </div>
+
+        <div class="search-section">
+            <input type="text" id="searchInput" placeholder="🔍 Search for vitamins, minerals, or foods..." />
+        </div>
+
+        <div class="tabs">
+            <button class="tab-button active" data-tab="vitamins">
+                Vitamins (<span id="vitamin-count">0</span>)
+            </button>
+            <button class="tab-button" data-tab="minerals">
+                Minerals (<span id="mineral-count">0</span>)
+            </button>
+        </div>
+
+        <div class="tab-content active" id="vitamins-content">
+            <div class="grid" id="vitamins-grid">
+                <!-- Vitamins will be loaded here dynamically -->
+            </div>
+        </div>
+
+        <div class="tab-content" id="minerals-content">
+            <div class="grid" id="minerals-grid">
+                <!-- Minerals will be loaded here dynamically -->
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Vitamins & Minerals Guide | Data sourced from FDA, NIH, and WHO</p>
+            <p class="disclaimer">This information is for educational purposes only. Consult with a healthcare professional before making dietary changes.</p>
+        </div>
+    </footer>
+
+    <!-- Modal for detailed view -->
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div id="modal-body">
+                <!-- Modal content will be loaded dynamically -->
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
+
+
